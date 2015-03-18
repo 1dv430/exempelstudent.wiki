@@ -14,39 +14,7 @@ Din rapport skall innehålla, delar inom parantes är frivilliga.
 * **Negativa erfarenheter:** Här beskriver du vad du anser gått dåligt i ditt projekt samt din analys av varför det gick dåligt och hur du ska undvika detta i framtida projekt.
 * **Sammanfattning:** Här knyter du ihop din rapport och drar slutsatser av dina erfarenheter och lärdomar. Blicka framåt och se utvecklingspotential hos både dig själv och din produkt.
 
-Fyll även i följande länkar (från din startsida) så att hela dokumentationen finns samlad från detta dokument.
-### Dokumentation
-* [Projektvision](Projektvision)
-* [Kravspecifikation (Project Backlog)](Kravspecifikation)
-
-### Iterationsplaner (Sprint Backlogs)
-* [Iteration 0](Iterationsplan-0)
-* Iteration 1
-* ...
-* Iteration 8
-
-### Testning
-* [Testspecifikation](Testspecifikation)
-    - [Testrapport 01](Testrapport-01)
-    - Testrapport 02
-    - Testrapport 03
-    - ...
-
-## Källkod
-* [Källkod](Kallkod) ([Repo](https://github.com/1dv430/exempelstudent))
-* Ev. extern dokumentation kring källkoden
-* Ev. [Arkitektur och systemdesign]
-
-## Applikationen
-* [Körbar version av applikationen]()
-* [Demonstrationsfilm]()
-
-## Tidsrapporter
-* [Tidsrapport Iteration -1]()
-* Tidsrapport Iteration 0)
-* ...
-* Tidsrapport Iteration 8
-
+Missa inte att länka in slutrapporten från startsidan på din Wiki!
 
 
 
