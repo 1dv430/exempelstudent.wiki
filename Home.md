@@ -4,17 +4,20 @@
 
 
 ## Iterationsplaner
-* [Iteration 0](Iterationsplan0)
-* [Iteration 1](Iterationsplan1)
+* [Iteration 0](Iterationsplan-0)
+* Iteration 1
+* ...
+* Iteration 8
 
 ## Tidsrapporter
 * [Tidsrapport Iteration -1]()
-* [Tidsrapport Iteration 0]()
+* Tidsrapport Iteration 0)
 * ...
+* Tidsrapport Iteration 8
 
 ## Testning
-* [Testspecifikation]()
-* [Testrapport]()
+* [Testspecifikation](Testspecifikation)
+* [Testrapport](Testrapport)
 
 ## Applikationen
 * [Källkod]()
