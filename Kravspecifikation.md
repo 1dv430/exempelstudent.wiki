@@ -3,8 +3,9 @@ Syftet med kravspecifikationen är att tydligt visa vad systemet skall göra fö
 
 Att dokumentera och hantera krav är mycket svårt och det finns många metoder för detta. En teknik för kravdokumentation som blivit populär i framförallt interaktiva system är Use Cases och User Stories. Andra sätt är enkla listor med “Systemet skall”, tabeller och tillståndsmaskiner kan vara bra för regelbaserade system.
 
-Det är viktigt att ni väljer de tekniker som krävs för erat projekt. Generella krav på krav är:
+Det är viktigt att ni väljer de tekniker som krävs för ert projekt. 
 
+Generella krav på kravspecifikationen är:
 * Unikt id
 * Tydligt förklarande namn
 * Typ/klassificering: (enligt någon modell t.ex. Projektkrav, Kvalitetskrav, Funktionellt krav, FURPS+)
