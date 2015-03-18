@@ -1,9 +1,9 @@
-
+* [Slutrapport](Slutrapport)
 * [Projektvision](Projektvision)
-* [Kravspecifikation](Kravspecifikation)
+* [Kravspecifikation (Project Backlog)](Kravspecifikation)
 
 
-## Iterationsplaner
+## Iterationsplaner (Sprint Backlogs)
 * [Iteration 0](Iterationsplan-0)
 * Iteration 1
 * ...
