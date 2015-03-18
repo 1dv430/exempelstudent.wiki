@@ -18,8 +18,7 @@ Projektrapport en skriver du förslagsvis här. Se förra årets [post mortems](
     - ...
 
 ## Källkod
-* [Källkod](Kallkod) [Repo](https://github.com/1dv430/exempelstudent)
-* 
+* [Källkod](Kallkod) ([Repo](https://github.com/1dv430/exempelstudent))
 * Ev. extern dokumentation kring källkoden
 * Ev. [Arkitektur och systemdesign]
 
