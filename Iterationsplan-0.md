@@ -13,10 +13,12 @@ Iterationsplanen bör innehålla:
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu ha samma lösenord i min lokala installation som på webhotellet så att settingsfilen inte behöver ändras.
 
 **Tidsrapport**
-|Krav                  |Uppgift|Status|Skattad tid|Verklig tid|
----------------------------------------------------------------------------
+|Krav|Uppgift|Status|Skattad tid|Verklig tid|
+|---------------------------------------------------------------------------|
 |2 – Skapa blogginlägg |Skapa formulär för att skriva ett inlägg|Klart|5|8|
-|2 – Skapa blogginlägg |Validering av inlägg	Klart	1	5
+|2 – Skapa blogginlägg |Validering av inlägg|Klart|1|5|
+
+
 2 – Skapa blogginlägg	Fixa formatering (fetstil, kursiv, understrykning)	Klart	8	6
 3 – Gilla blogginlägg	Gör grafik för like knapp	Ej påbörjat	2	
 …	…	…	…	…
