@@ -1,6 +1,6 @@
 
-[Projektvision](Projektvision)
-[Kravspecifikation](Kravspecifikation)
+* [Projektvision](Projektvision)
+* [Kravspecifikation](Kravspecifikation)
 
 
 ## Iterationsplaner
