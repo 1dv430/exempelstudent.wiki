@@ -19,7 +19,7 @@
 
 ## Testning
 * [Testspecifikation](Testspecifikation)
-* [Testrapport 01](Testrapport-01)
+* [Testrapport](Testrapport)
 
 ## Applikationen
 * [Källkod](Kallkod)
