@@ -5,7 +5,7 @@ Att dokumentera och hantera krav är mycket svårt och det finns många metoder 
 
 Det är viktigt att ni väljer de tekniker som krävs för ert projekt. 
 
-Generella krav på kravspecifikationen är:
+Generella krav på krav är:
 * Unikt id
 * Tydligt förklarande namn
 * Typ/klassificering: (enligt någon modell t.ex. Projektkrav, Kvalitetskrav, Funktionellt krav, FURPS+)
