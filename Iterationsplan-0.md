@@ -15,26 +15,26 @@ Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog d
 **Tidsrapport**
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
-|---------------------------------------------------------------------------|
+|----|-------|------|----------:|----------:|
 |2 – Skapa blogginlägg |Skapa formulär för att skriva ett inlägg|Klart|5|8|
 |2 – Skapa blogginlägg |Validering av inlägg|Klart|1|5|
+|2 – Skapa blogginlägg |Fixa formatering (fetstil, kursiv, understrykning)|Klart|8|6|
+|3 – Gilla blogginlägg |Gör grafik för like knapp|Ej påbörjat|2|	
+|…|…|…|…|…|
+|||Summa|19|24|
+|||Tid sedan föregående iteration||46|
+|||Tid totalt i projektet||70|
 
+###Mål
+Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett inlägg. Leverans till driftsmiljön skall också gå smidigare.
 
-2 – Skapa blogginlägg	Fixa formatering (fetstil, kursiv, understrykning)	Klart	8	6
-3 – Gilla blogginlägg	Gör grafik för like knapp	Ej påbörjat	2	
-…	…	…	…	…
-Summa	19	24
-Tid sedan föregående iteration		46
-Tid totalt i projektet		70
-Mål
-Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett inlägg. Leverans till webbhotellet skall också gå smidigare.
-
-Krav	Uppgift	Status	Skattad tid	Verklig tid
-Sätt samma lösenord på databsen i utvecklingsmiljö som på webbhotellet		1	
-3 – Gilla blogginlägg	Gör grafik för like knapp		2	
-3 – Gilla blogginlägg	Visa antalet likes på ett inlägg		2	
-3 – Gilla blogginlägg	Klickbar like knapp på inlägg		4	
-…	…	…	…	…
-Summa	19	
-Tid sedan föregående iteration		70
-Tid totalt i projektet		70
+|Krav|Uppgift|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+||Sätt samma lösenord på databsen i utvecklingsmiljö som på webbhotellet||1||	
+|3 – Gilla blogginlägg|Gör grafik för like knapp||2||	
+|3 – Gilla blogginlägg|Visa antalet likes på ett inlägg||2||	
+|3 – Gilla blogginlägg|Klickbar like knapp på inlägg||4||	
+|…|…|…|…|…|
+|||Summa|19||
+|||Tid sedan föregående iteration||70|
+|||Tid totalt i projektet||70|
