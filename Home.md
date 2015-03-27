@@ -12,6 +12,7 @@
 * Iteration 8
 
 ## Tidsrapporter
+* Sammanställning av tidsrapporter
 * [Tidsrapport Iteration -1](Iterationsplan-0#tidsrapport)
 * Tidsrapport Iteration 0)
 * ...
