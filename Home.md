@@ -12,7 +12,7 @@
 * Iteration 8
 
 ## Tidsrapporter
-* [Tidsrapport Iteration -1]()
+* [Tidsrapport Iteration -1](Iterationsplan-0#tidsrapport)
 * Tidsrapport Iteration 0)
 * ...
 * Tidsrapport Iteration 8
