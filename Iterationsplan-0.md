@@ -12,7 +12,7 @@ Iterationsplanen bör innehålla:
 **Analys av föregående iteration.**
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu ha samma lösenord i min lokala installation som på webhotellet så att settingsfilen inte behöver ändras.
 
-**Tidsrapport**
+**Tidsrapport** (#tidsrapport)
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
