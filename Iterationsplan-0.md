@@ -30,10 +30,10 @@ Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett i
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-||Sätt samma lösenord på databsen i utvecklingsmiljö som på webbhotellet||1||	
-|3 – Gilla blogginlägg|Gör grafik för like-knapp||2||	
-|3 – Gilla blogginlägg|Visa antalet likes på ett inlägg||2||	
-|3 – Gilla blogginlägg|Klickbar like knapp på inlägg||4||	
+||Sätt samma lösenord på databsen i utvecklingsmiljö som på webbhotellet|-|1||	
+|3 – Gilla blogginlägg|Gör grafik för like-knapp|-|2||	
+|3 – Gilla blogginlägg|Visa antalet likes på ett inlägg|-|2||	
+|3 – Gilla blogginlägg|Klickbar like knapp på inlägg|-|4||	
 |…|…|…|…|…|
 |||Summa|19||
 |||Tid sedan föregående iteration||70|
