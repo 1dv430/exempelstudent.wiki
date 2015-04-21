@@ -2,3 +2,7 @@
 
 * SASS för effektivare CSS-kodande
 
+* Grunt?
+
+* Digital Ocean?
+
