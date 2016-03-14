@@ -6,7 +6,7 @@
 * [Ordlista](Ordlista) (frivillig)
 
 ## Sprint Backlogs
-* [Iteration 0](Iterationsplan-0)
+* [Iteration 0](Sprint-backlog-0)
 * Iteration 1
 * ...
 * Iteration 8
