@@ -1,6 +1,6 @@
-``Iterationsplanen är en detaljerad plan för en iteration, i detta fall en vecka. Den upprättas med input från t.ex. Risklistan, Kravspecifikation, Vision, Testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndownchart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och burndownchart skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
+``Sprint backlog (iterationsplan) är en detaljerad plan för en iteration, i detta fall en vecka. Den upprättas med input från t.ex. Risklistan, Kravspecifikation, Vision, Testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndownchart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och burndownchart skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
 
-Iterationsplanen bör innehålla:
+Din sprint backlog bör innehålla:
 
 * Analys av föregående iteration; en kort text kring vad som gick bra och vad som inte gick så bra.
 * Tidsrapport – skattad vs. verklig tid för varje mål, totalt arbetad tid i iterationen och projektet.
@@ -8,7 +8,7 @@ Iterationsplanen bör innehålla:
 * Burndownchart – ej obligatoriskt
 
 ### Enkelt exempel
-**Iterationsplan v4**
+**Sprint backlog v4**
 **Analys av föregående iteration.**
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu ha samma lösenord i min lokala installation som på webhotellet så att settingsfilen inte behöver ändras.
 
