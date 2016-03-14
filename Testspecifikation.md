@@ -1,29 +1,23 @@
-Testspecifikationen listar helt enkelt de testfall som skall genomföras för att testa ett eller flera krav, samt beskriver allmänt vad som krävs för att genomföra ett olika systemtester. Testfallen kan antingen vara en del av testspecifikationen eller separata dokument i sig.
+Testspecifikationen visar hur testningen ska gå till. Den bör innehålla en testplan där testverktyg och tillväga gångsätt gås igenom tillsammans med information om hur en annan utvecklare kan utföra dina tester. Vilka verktyg krävs och hur dessa är konfigurerade. Kost sagt hur en oberoende testare kan genomföra testerna.
 
-Testspecifikationen bör innehålla:
+Några angreppssätt för testning är:
 
-* Allmänna testprocedurer
-* Systemtester med referenser till testfall
-* Testfall
+* Test cases skrivs med hjälp av kraven. Testar så att systemet har den förväntade funktionaliteten ofta hittar man även svagheter i kraven när denna typ av testfall skrivs.
+* Negativ testning – Använder “olämplig indata” och testar förväntade felmeddelanden. Testar det man inte ska kunna göra i systemet även detta ger ofta upphov till förbättrade och nya krav (t.ex. krav för felhantering)
+* Automatiserad testning, kod skrivs som testar den kod som finns i systemet automatiskt. Testar att funktionerna i koden fungerar som tänkt. Finns även “robotar” som testar automatiskt via användargränssnittet t.ex. selenium.
+* Explorativ testning, testaren använder systemet och loggar vad hen gör, om något oväntat dyker upp kan sedan ett testfall skapas med hjälp av loggen. Kan också ge en lista med förbättringspunkter och inte bara buggar.
+* Stresstestning, systemet testas under extrema förhållanden (t.ex. väldigt mycket data, väldigt många användare, väldigt lite minne etc) för att se hur systemet reagerar under dessa omständigheter. Avslöjar ofta problem som kan vara svåra att hitta annars.
+* Användartester – slutanvändare får använda systemet för att utföra sina tänkta uppgifter. Problem och kommentarer som uppkommer tas till vara. Kan används för att utvärdera användarvänlighet eller att jämföra olika tillvägagångssätt (A/B – testning). I detta projekt kan användartester göras så enkelt som att låta en eller flera kamrater använda systemet.
 
-Ett systtemtest är helt enkelt en lista av testfall med syfte att testa något specifikt, t.ex. ett baskrav, särskild vikt bör läggas vid kvalitétskrav då dessa ofta är resurskrävande och svåra att testa.
+I testspecifikationen ska en beskrivning de "test suits" som finns och hur dessa är kopplade till de krav som finns på applikationen samt var man kan hitta dessa. Varje "test suit" består av flera "test cases" (testfall) för att täcka upp olika möjligheter i koden.
 
-Ett testfall bör innehålla:
+Använder man automatiserad testning med hjälp av testramverk (så som mocha för javascript) dokumenteras testfallen med koden  (eller kommentarer i koden). Gör man användartester ska varje test case dokumenteras i testspecifikationen (under en egen rubrik) med följande information:
 
 * Referens till vilket eller vilka krav som testas
 * Indata specifikation, d.v.s. vilken indata skall användas
 * Utdata specifikation, d.v.s. vilken utdata förväntas
 * Steg för steg beskrivning hur testfallet genomförs (har man ett användningsfall så har man redan detta.)
 
-Målet är att en oberoende testare skall kunna genomföra och avgöra om avgöra om testet är lyckat eller inte. Glöm inte heller att testning inte enbart är ett mekaniskt arbete, försök att vara kreativa era testfall och hitta kluriga situationer som ni inte tänkt på.
+**Målet är att en oberoende testare skall kunna genomföra och avgöra om avgöra om testet är lyckat eller inte.** Glöm inte heller att testning inte enbart är ett mekaniskt arbete, försök att vara kreativa era testfall och hitta kluriga situationer som ni inte tänkt på.
 
-Några angreppssätt för testning är:
-
-* Testfall skrivs med hjälp av kraven, lämplig indata och förväntad utdata specas. Testar så att systemet har den förväntade funktionaliteten ofta hittar man även svagheter i kraven när denna typ av testfall skrivs.
-* Negativ testning – “olämplig indata” specas och förväntade felmeddelanden specas. Testar det man inte ska kunna göra i systemet även detta ger ofta upphov till förbättrade och nya krav (t.ex. krav för felhantering)
-* Automatiserad testning, kod skrivs som testar den kod som finns i systemet automatiskt. Testar att funktionerna i koden fungerar som tänkt. Finns även “robotar” som testar automatiskt via användargränssnittet t.ex. selenium.
-* Explorativ testning, testaren använder systemet och loggar vad han gör, om något oväntat dyker upp kan sedan ett testfall skapas med hjälp av loggen. Kan också ge en lista med förbättringspunkter och inte bara buggar.
-* Stresstestning, systemet testas under extrema förhållanden (t.ex. väldigt mycket data, väldigt många användare, väldigt lite minne etc) för att se hur systemet reagerar under dessa omständigheter. Avslöjar ofta problem som kan vara svåra att hitta annars.
-* Användartester – slutanvändare får använda systemet för att utföra sina tänkta uppgifter. Problem och kommentarer som uppkommer tas till vara. Kan används för att utvärdera användarvänlighet eller att jämföra olika tillvägagångssätt (A/B – testning). I detta projekt kan användartester göras så enkelt som att låta en eller flera kamrater använda systemet.
-
-Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att man inte testar bra är att man inte hittar några buggar. Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet!
+Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att man inte testar bra är att man inte hittar några buggar. **Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet!**
