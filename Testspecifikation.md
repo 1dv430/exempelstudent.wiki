@@ -1,4 +1,4 @@
-Testspecifikationen visar hur testningen ska gå till. Den bör innehålla en testplan där testverktyg och tillväga gångsätt gås igenom tillsammans med information om hur en annan utvecklare kan utföra dina tester. Vilka verktyg krävs och hur dessa är konfigurerade. Kost sagt hur en oberoende testare kan genomföra testerna.
+Testspecifikationen visar hur testningen ska gå till. Den bör innehålla en testplan där testverktyg och tillväga gångsätt gås igenom tillsammans med information om hur en annan utvecklare kan utföra dina tester. Vilka verktyg krävs och hur dessa är konfigurerade. Kort sagt hur en oberoende testare kan genomföra testerna.
 
 Några angreppssätt för testning är:
 
@@ -8,6 +8,10 @@ Några angreppssätt för testning är:
 * Explorativ testning, testaren använder systemet och loggar vad hen gör, om något oväntat dyker upp kan sedan ett testfall skapas med hjälp av loggen. Kan också ge en lista med förbättringspunkter och inte bara buggar.
 * Stresstestning, systemet testas under extrema förhållanden (t.ex. väldigt mycket data, väldigt många användare, väldigt lite minne etc) för att se hur systemet reagerar under dessa omständigheter. Avslöjar ofta problem som kan vara svåra att hitta annars.
 * Användartester – slutanvändare får använda systemet för att utföra sina tänkta uppgifter. Problem och kommentarer som uppkommer tas till vara. Kan används för att utvärdera användarvänlighet eller att jämföra olika tillvägagångssätt (A/B – testning). I detta projekt kan användartester göras så enkelt som att låta en eller flera kamrater använda systemet.
+
+I detta projekt vill vi att ni försöker sätta upp en testmiljö där ni kan utföra automatiserad testning i form av enhetstestning och integreringstester. Du får själv undersöka vad det finns för verktyg kring testning för just den plattform du jobbar för. Naturligtvis är det svårt att testa hela applikationen med dessa automatiska tester varför även användartester bör utformas, speciellt i projekts slutfas där applikationens kvalité ska garanteras.
+
+### Innehåll
 
 I testspecifikationen ska en beskrivning de "test suits" som finns och hur dessa är kopplade till de krav som finns på applikationen samt var man kan hitta dessa. Varje "test suit" består av flera "test cases" (testfall) för att täcka upp olika möjligheter i koden.
 
