@@ -1,4 +1,4 @@
-Testspecifikationen visar hur testningen ska gå till. Den bör innehålla en testplan där testverktyg och tillväga gångsätt gås igenom tillsammans med information om hur en annan utvecklare kan utföra dina tester. Vilka verktyg krävs och hur dessa är konfigurerade. Kort sagt hur en oberoende testare kan genomföra testerna.
+Testspecifikationen visar hur testningen ska gå till. Den bör innehålla en testplan där testverktyg och tillvägagångsätt för hur applikationen ska testas gås. Vilka verktyg krävs och hur dessa är konfigurerade. Kort sagt hur en oberoende testare kan genomföra testerna som hör till applikationen.
 
 Några angreppssätt för testning är:
 
@@ -9,13 +9,13 @@ Några angreppssätt för testning är:
 * Stresstestning, systemet testas under extrema förhållanden (t.ex. väldigt mycket data, väldigt många användare, väldigt lite minne etc) för att se hur systemet reagerar under dessa omständigheter. Avslöjar ofta problem som kan vara svåra att hitta annars.
 * Användartester – slutanvändare får använda systemet för att utföra sina tänkta uppgifter. Problem och kommentarer som uppkommer tas till vara. Kan används för att utvärdera användarvänlighet eller att jämföra olika tillvägagångssätt (A/B – testning). I detta projekt kan användartester göras så enkelt som att låta en eller flera kamrater använda systemet.
 
-I detta projekt vill vi att ni försöker sätta upp en testmiljö där ni kan utföra automatiserad testning i form av enhetstestning och integreringstester. Du får själv undersöka vad det finns för verktyg kring testning för just den plattform du jobbar för. Naturligtvis är det svårt att testa hela applikationen med dessa automatiska tester varför även användartester bör utformas, speciellt i projekts slutfas där applikationens kvalité ska garanteras.
+I detta projekt vill vi att ni försöker sätta upp en testmiljö där ni kan utföra automatiserad testning i form av enhetstestning och integreringstester. Du får själv undersöka vad det finns för verktyg kring testning för just den plattform du jobbar för. Naturligtvis är det svårt att testa hela applikationen med dessa automatiska tester varför även användartester bör utformas, speciellt i projekts slutfas där applikationens kvalité ska garanteras. Tänk också på att utforma din kod så att den blir testbar. Se till att varje funktion gör en sak som är enkel att skriva tester till.
 
 ### Innehåll
 
-I testspecifikationen ska en beskrivning de "test suits" som finns och hur dessa är kopplade till de krav som finns på applikationen samt var man kan hitta dessa. Varje "test suit" består av flera "test cases" (testfall) för att täcka upp olika möjligheter i koden.
+Förutom en testplan ska testspecifikationen innehålla en beskrivning de "test suits" som finns och hur dessa är kopplade till de krav som finns på applikationen samt var man kan hitta dessa. Varje "test suit" består av flera "test cases" (testfall) för att täcka upp olika möjligheter i koden.
 
-Använder man automatiserad testning med hjälp av testramverk (så som mocha för javascript) dokumenteras testfallen med koden  (eller kommentarer i koden). Gör man användartester ska varje test case dokumenteras i testspecifikationen (under en egen rubrik) med följande information:
+Använder man automatiserad testning med hjälp av testramverk (så som mocha för javascript) dokumenteras testfallen med själva testkoden  (eller kommentarer i koden). Gör man användartester ska varje test case dokumenteras i testspecifikationen med följande information:
 
 * Referens till vilket eller vilka krav som testas
 * Indata specifikation, d.v.s. vilken indata skall användas
