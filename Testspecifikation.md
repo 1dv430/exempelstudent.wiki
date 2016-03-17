@@ -25,3 +25,6 @@ Använder man automatiserad testning med hjälp av testramverk (så som mocha f�
 **Målet är att en oberoende testare skall kunna genomföra och avgöra om avgöra om testet är lyckat eller inte.** Glöm inte heller att testning inte enbart är ett mekaniskt arbete, försök att vara kreativa era testfall och hitta kluriga situationer som ni inte tänkt på.
 
 Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att man inte testar bra är att man inte hittar några buggar. **Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet! Glöm inte heller att använda din projektgrupp där ni hela tiden kan testa varandras applikationer och på så sätt hitta buggar**
+
+För er som jobbar med JavaScript-stacken kan denna video vara till hjälp vad det gäller testverktyg:
+https://www.youtube.com/watch?v=Q8Jl85FJz4E
