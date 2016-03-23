@@ -7,9 +7,7 @@
 
 ## Sprint Backlogs
 * [Iteration 0](Sprint-backlog-0)
-* Iteration 1
-* ...
-* Iteration 8
+
 
 ## Testning
 * [Testspecifikation](Testspecifikation)
