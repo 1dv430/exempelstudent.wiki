@@ -12,7 +12,7 @@ Din sprint backlog bör innehålla:
 **Analys av föregående iteration.**
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu ha samma lösenord i min lokala installation som på webhotellet så att settingsfilen inte behöver ändras.
 
-####Tidsrapport
+#### Tidsrapport
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
@@ -24,17 +24,3 @@ Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog d
 | | |Summa|19|24|
 | | |Tid sedan föregående iteration| |46|
 | | |Tid totalt i projektet| |70|
-
-###Mål
-Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett inlägg. Leverans till driftsmiljön skall också gå smidigare.
-
-|Krav|Uppgift|Status|Skattad tid|Verklig tid|
-|----|-------|------|----------:|----------:|
-||Sätt samma lösenord på databsen i utvecklingsmiljö som på webbhotellet|-|1||	
-|3 – Gilla blogginlägg|Gör grafik för like-knapp|-|2||	
-|3 – Gilla blogginlägg|Visa antalet likes på ett inlägg|-|2||	
-|3 – Gilla blogginlägg|Klickbar like knapp på inlägg|-|4||	
-|…|…|…|…|…|
-|||Summa|19||
-|||Tid sedan föregående iteration||70|
-|||Tid totalt i projektet||70|
