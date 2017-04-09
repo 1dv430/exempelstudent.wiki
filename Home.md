@@ -16,5 +16,5 @@
 ## Applikationen
 * [Källkod](Kallkod)
 * [Körbar version av applikationen]()
-* [Arkitektur och systemdesign]
+* [Arkitektur och systemdesign]()
 * [Demonstrationsfilm]()
