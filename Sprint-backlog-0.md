@@ -22,5 +22,5 @@ Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog d
 |3 – Gilla blogginlägg |Gör grafik för like knapp|Ej påbörjat|2| |	
 |…|…|…|…|…|
 | | |Summa|19|24|
-| | |Tid sedan föregående iteration| |46|
+| | || ||
 | | |Tid totalt i projektet| |70|
