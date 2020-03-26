@@ -1,7 +1,7 @@
 * [Post Mortem - Slutrapport](Slutrapport)
 * [Projektvision](Projektvision)
 * [Project backlog](Product-backlog)
-* [Projektplan](Projektplan) 
+* [Projektplan](Projektplan) (frivillig)
 * [Risklista](Risklista) (frivillig)
 * [Ordlista](Ordlista) (frivillig)
 
